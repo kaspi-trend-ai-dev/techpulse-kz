@@ -1,7 +1,7 @@
 {
   "summary": {
-    "scanned": 1672,
-    "validJson": 1672,
+    "scanned": 1677,
+    "validJson": 1677,
     "invalidJson": 0,
     "reviewRecommended": 22,
     "highPriority": 1,
@@ -10,7 +10,7 @@
       "depth": 98,
       "quality": 3,
       "specificity": 122,
-      "metadata": 197,
+      "metadata": 198,
       "local": 3
     }
   },
@@ -5898,6 +5898,22 @@
       "score": 1,
       "bodyCharacters": 1445,
       "paragraphs": 6,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
+      "slug": "vietnamskij-stroitelnyj-gigant-coteccons-ukreplyaet-pozicii-v-kazahstane",
+      "title": "Вьетнамский строительный гигант Coteccons расширяет проекты и влияние в Казахстане",
+      "region": "kz",
+      "date": "2026-12-16",
+      "score": 1,
+      "bodyCharacters": 1790,
+      "paragraphs": 8,
       "issues": [
         {
           "type": "metadata",
