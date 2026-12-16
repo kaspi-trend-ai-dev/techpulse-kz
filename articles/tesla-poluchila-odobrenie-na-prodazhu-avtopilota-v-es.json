@@ -1,0 +1,40 @@
+{
+  "region": "global",
+  "slug": "tesla-poluchila-odobrenie-na-prodazhu-avtopilota-v-es",
+  "title": "Tesla получила разрешение на продажу системы помощи водителю по всей Европе",
+  "description": "Система продвинутого водительского ассистента Tesla теперь одобрена для всех стран Евросоюза и скоро будет доступна подписчикам, что открывает для компании новый источник дохода в регионе.",
+  "date": "2026-12-16",
+  "category": "технологии",
+  "sections": [
+    {
+      "heading": "Новое разрешение для Tesla на рынке ЕС",
+      "paragraphs": [
+        "Европейский Союз официально одобрил продвинутую систему помощи водителю Tesla под новым названием Tesla Assisted Driving, которая вскоре начнёт распространяться на всех клиентов в 27 странах-членах ЕС. Такое решение стало результатом интенсивных технических консультаций с голландским регулятором RDW и национальными органами стран Евросоюза.",
+        "Одобрение включает внесение изменений в систему, таких как ограничение максимальной скорости, переименование и улучшения в мониторинге внимания водителя, что позволило достигнуть баланса между инновациями и требованиями безопасности."
+      ]
+    },
+    {
+      "heading": "Особенности и значение системы для компании",
+      "paragraphs": [
+        "Система Tesla Assisted Driving, ранее известная как Full Self-Driving (Supervised), предусматривает помощь водителю в управлении автомобилем, включая руление, торможение, перестроение на дорогах и автоматическую парковку. Чтобы использовать её, необходима активная подписка и постоянный контроль водителя.",
+        "Данный сервис является ключевым элементом бизнес-стратегии Tesla: руководство компании планирует к 2035 году увеличить число активных подписок до 10 миллионов, что напрямую влияет на большой мотивационный пакет оплат CEO Tesla Илона Маска."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tesla gets green light to sell its assisted-driving software across the EU",
+      "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+      "published": "2026-12-15"
+    }
+  ],
+  "publishedAt": "2026-12-16T14:54:07.973Z",
+  "image": {
+    "url": "https://techcrunch.com/wp-content/uploads/2024/04/GettyImages-1387689268.jpg?w=1024",
+    "source": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+    "credit": "Kirsten Korosec",
+    "license": "Лицензия не проверена",
+    "alt": "In this aerial view, newly completed Tesla Model Y electric cars stand at the new Tesla Gigafactory electric car manufacturing plant on March 25, 2022 near Gruenheide, Germany.",
+    "verified": true
+  }
+}
