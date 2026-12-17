@@ -4,9 +4,9 @@
 
 | Показатель | Количество |
 |---|---:|
-| JSON-файлов в архиве | 1677 |
-| Успешно прочитаны | 1677 |
-| Статей для ручной проверки (оценка ≥5) | 22 |
+| JSON-файлов в архиве | 1692 |
+| Успешно прочитаны | 1692 |
+| Статей для ручной проверки (оценка ≥5) | 23 |
 | Высокий приоритет (оценка ≥10) | 1 |
 | Кандидатов на дубли | 0 |
 | Некорректных JSON | 0 |
@@ -14,8 +14,8 @@
 ## Признаки для проверки
 
 - metadata: 198
-- specificity: 122
-- depth: 98
+- specificity: 123
+- depth: 100
 - quality: 3
 - local: 3
 
@@ -25,6 +25,7 @@
 |---:|---|---|
 | 11 | [Огонь и густой дым: в Алматы загорелся легковой автомобиль на улице Тлендиева](https://harmex.asia/articles/v-almaty-zagorelsya-avtomobil-na-ulitse-tlendieva.html) | Менее 700 знаков основного текста; Меньше трёх содержательных абзацев; Article lacks sufficient sourced detail (less than 450 characters of body text) |
 | 9 | ["Окжетпес" разгромил "Каспий" в матче чемпионата Казахстана по футболу](https://harmex.asia/articles/okzhetpes-pobeditel-s-razgromnym-schetom-v-chempionate-kazahstana.html) | Менее 700 знаков основного текста; Меньше трёх содержательных абзацев; Article lacks sufficient sourced detail (less than 450 characters of body text) |
+| 7 | [В Актау произошёл взрыв в ларьке с самсой: три человека в тяжёлом состоянии](https://harmex.asia/articles/vzryv-v-larke-s-samsoj-v-aktau-postradali-tri-cheloveka-sostoyanie-tyazheloe.html) | Менее 700 знаков основного текста; Меньше трёх содержательных абзацев; Нет числовых данных при коротком материале (проверить вручную) |
 | 6 | [Генеральный директор Proton Энди Йен получил Liberal Award 2026 года](https://harmex.asia/articles/proton-ceo-andy-yen-wins-2026-liberal-award.html) | Мало информации в описании; Менее 700 знаков основного текста; Регион не указан |
 | 5 | [Айым Сейтметова и дочь в образах героинь "Семейки Аддамс"](https://harmex.asia/articles/ayym-seytmetova-i-ee-malenkaya-doch-primerili-obrazy-geroev-semeyki-addams.html) | Менее 700 знаков основного текста; Меньше трёх содержательных абзацев |
 | 5 | [Бешбармак для американцев, кюй на домбре: как казахстанцы выражают любовь к Родине](https://harmex.asia/articles/kazakhstancy-vyrazhayut-lyubov-k-rodine-beshbarmak-i-dombr.html) | Менее 700 знаков основного текста; Нет числовых данных при коротком материале (проверить вручную) |

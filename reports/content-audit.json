@@ -1,15 +1,15 @@
 {
   "summary": {
-    "scanned": 1677,
-    "validJson": 1677,
+    "scanned": 1692,
+    "validJson": 1692,
     "invalidJson": 0,
-    "reviewRecommended": 22,
+    "reviewRecommended": 23,
     "highPriority": 1,
     "duplicateCandidates": 0,
     "issueTypes": {
-      "depth": 98,
+      "depth": 100,
       "quality": 3,
-      "specificity": 122,
+      "specificity": 123,
       "metadata": 198,
       "local": 3
     }
@@ -70,6 +70,32 @@
           "type": "quality",
           "weight": 4,
           "message": "Article lacks sufficient sourced detail (less than 450 characters of body text)"
+        }
+      ]
+    },
+    {
+      "slug": "vzryv-v-larke-s-samsoj-v-aktau-postradali-tri-cheloveka-sostoyanie-tyazheloe",
+      "title": "В Актау произошёл взрыв в ларьке с самсой: три человека в тяжёлом состоянии",
+      "region": "kz",
+      "date": "2026-12-17",
+      "score": 7,
+      "bodyCharacters": 454,
+      "paragraphs": 2,
+      "issues": [
+        {
+          "type": "depth",
+          "weight": 3,
+          "message": "Менее 700 знаков основного текста"
+        },
+        {
+          "type": "depth",
+          "weight": 2,
+          "message": "Меньше трёх содержательных абзацев"
+        },
+        {
+          "type": "specificity",
+          "weight": 2,
+          "message": "Нет числовых данных при коротком материале (проверить вручную)"
         }
       ]
     },
