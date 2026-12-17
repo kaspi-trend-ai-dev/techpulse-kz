@@ -1,0 +1,38 @@
+{
+  "region": "kz",
+  "slug": "vzryv-v-larke-s-samsoj-v-aktau-postradali-tri-cheloveka-sostoyanie-tyazheloe",
+  "title": "В Актау произошёл взрыв в ларьке с самсой: три человека в тяжёлом состоянии",
+  "description": "В городе Актау в торговом киоске, где продают самсу, произошёл взрыв газового баллона. Три человека получили тяжёлые ожоги и были госпитализированы в Мангистаускую областную многопрофильную больницу.",
+  "date": "2026-12-17",
+  "category": "здоровье",
+  "sections": [
+    {
+      "heading": "Взрыв в ларьке в Актау",
+      "paragraphs": [
+        "В Актау в киоске для продажи самсы произошёл взрыв газового баллона. В результате инцидента пострадали три человека — двое мужчин и женщина, которые получили ожоги различной степени тяжести."
+      ]
+    },
+    {
+      "heading": "Состояние пострадавших и медицинская помощь",
+      "paragraphs": [
+        "Пострадавших доставили в Мангистаускую областную многопрофильную больницу. В пресс-службе медучреждения сообщили, что состояние всех пациентов оценивается как тяжёлое. Им оказывают необходимую медицинскую помощь, и они находятся под постоянным наблюдением врачей."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Пострадавшие при взрыве в ларьке в Актау находятся в тяжелом состоянии",
+      "url": "https://www.nur.kz/incident/emergency/2469012-postradavshie-pri-vzryve-v-larke-v-aktau-nahodyatsya-v-tyazhelom-sostoyanii/",
+      "published": "2026-12-17"
+    }
+  ],
+  "publishedAt": "2026-12-17T02:39:03.902Z",
+  "image": {
+    "url": "https://cdn.nur.kz/images/1200x675/995cd284a3fe55c3ca598ccff1fbe916.jpeg?version=1",
+    "source": "https://www.nur.kz/incident/emergency/2469012-postradavshie-pri-vzryve-v-larke-v-aktau-nahodyatsya-v-tyazhelom-sostoyanii/",
+    "credit": "https://www.facebook.com/victor.eremchuck",
+    "license": "Лицензия не проверена",
+    "alt": "Место происшествия",
+    "verified": true
+  }
+}
