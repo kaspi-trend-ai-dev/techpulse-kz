@@ -1,7 +1,7 @@
 {
   "summary": {
-    "scanned": 1692,
-    "validJson": 1692,
+    "scanned": 1716,
+    "validJson": 1716,
     "invalidJson": 0,
     "reviewRecommended": 23,
     "highPriority": 1,
@@ -10,7 +10,7 @@
       "depth": 100,
       "quality": 3,
       "specificity": 123,
-      "metadata": 198,
+      "metadata": 199,
       "local": 3
     }
   },
@@ -5155,6 +5155,22 @@
       "date": "2026-10-24",
       "score": 1,
       "bodyCharacters": 1448,
+      "paragraphs": 6,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
+      "slug": "okolo-80-chelovek-popali-v-travmpunkt-iz-za-silnogo-gololeda-v-aktau",
+      "title": "В Актау из-за сильного гололеда около 80 человек обратились за медицинской помощью",
+      "region": "kz",
+      "date": "2026-12-18",
+      "score": 1,
+      "bodyCharacters": 703,
       "paragraphs": 6,
       "issues": [
         {
