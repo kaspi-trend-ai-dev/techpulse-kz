@@ -1,7 +1,7 @@
 {
   "summary": {
-    "scanned": 1716,
-    "validJson": 1716,
+    "scanned": 1741,
+    "validJson": 1741,
     "invalidJson": 0,
     "reviewRecommended": 23,
     "highPriority": 1,
@@ -10,7 +10,7 @@
       "depth": 100,
       "quality": 3,
       "specificity": 123,
-      "metadata": 199,
+      "metadata": 202,
       "local": 3
     }
   },
@@ -5037,6 +5037,22 @@
       ]
     },
     {
+      "slug": "mistral-predstavil-efektivnye-iskusstvennye-intellekty-konkuriruyushchie-s-kitayskimi-modelyami",
+      "title": "Mistral представила новые доступные AI-модели, конкурирующие с китайскими аналогами",
+      "region": "global",
+      "date": "2026-12-19",
+      "score": 1,
+      "bodyCharacters": 1197,
+      "paragraphs": 6,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
       "slug": "modulnye-pinbolnye-mashiny-sovremennye-vozmozhnosti-ot-multimorphic-p3",
       "title": "Модульные пинбольные аппараты: новые возможности для домашних развлечений от Multimorphic P3",
       "region": "unknown",
@@ -5140,6 +5156,22 @@
       "score": 1,
       "bodyCharacters": 2033,
       "paragraphs": 7,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
+      "slug": "novyy-nauchno-educativnyy-hab-v-pavlodare-otkryvaet-dveri-dlya-studentov",
+      "title": "В Павлодаре открылся новый научно-образовательный хаб BEKTUROV HUB для студентов",
+      "region": "kz",
+      "date": "2026-12-18",
+      "score": 1,
+      "bodyCharacters": 1245,
+      "paragraphs": 4,
       "issues": [
         {
           "type": "metadata",
@@ -5705,6 +5737,22 @@
           "type": "metadata",
           "weight": 1,
           "message": "Регион не указан"
+        }
+      ]
+    },
+    {
+      "slug": "thinking-machines-real-time-ai-model-limited-preview-2026",
+      "title": "Компания Thinking Machines выпустила ограниченную публичную версию реального AI-моделя с голосом и видео",
+      "region": "global",
+      "date": "2026-12-19",
+      "score": 1,
+      "bodyCharacters": 1744,
+      "paragraphs": 6,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
         }
       ]
     },
