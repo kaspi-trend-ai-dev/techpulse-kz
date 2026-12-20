@@ -1,7 +1,7 @@
 {
   "summary": {
-    "scanned": 1741,
-    "validJson": 1741,
+    "scanned": 1766,
+    "validJson": 1766,
     "invalidJson": 0,
     "reviewRecommended": 23,
     "highPriority": 1,
@@ -9,8 +9,8 @@
     "issueTypes": {
       "depth": 100,
       "quality": 3,
-      "specificity": 123,
-      "metadata": 202,
+      "specificity": 125,
+      "metadata": 203,
       "local": 3
     }
   },
@@ -2352,6 +2352,22 @@
       ]
     },
     {
+      "slug": "besplatnaya-razdacha-kosmetiki-v-aktau-obernulas-davkoi-i-vmashatelstvom-politsii",
+      "title": "Бесплатная раздача косметики в Актау вылилась в давку и вмешательство полиции",
+      "region": "kz",
+      "date": "2026-12-20",
+      "score": 2,
+      "bodyCharacters": 706,
+      "paragraphs": 4,
+      "issues": [
+        {
+          "type": "specificity",
+          "weight": 2,
+          "message": "Нет числовых данных при коротком материале (проверить вручную)"
+        }
+      ]
+    },
+    {
       "slug": "blizzard-prolongs-wow-forever-beta-and-opens-name-reservations",
       "title": "Blizzard продлевает бета-тестирование World of Warcraft: Forever и запускает резервирование имён перед запуском в ноябре",
       "region": "global",
@@ -2460,6 +2476,22 @@
       "score": 2,
       "bodyCharacters": 821,
       "paragraphs": 6,
+      "issues": [
+        {
+          "type": "specificity",
+          "weight": 2,
+          "message": "Нет числовых данных при коротком материале (проверить вручную)"
+        }
+      ]
+    },
+    {
+      "slug": "faa-whistleblower-ai-rollout-confuses-air-traffic-controllers",
+      "title": "Сотрудник FAA рассказал о путанице и разочаровании из-за поспешного внедрения ИИ в управление воздушным движением",
+      "region": "global",
+      "date": "2026-12-20",
+      "score": 2,
+      "bodyCharacters": 971,
+      "paragraphs": 4,
       "issues": [
         {
           "type": "specificity",
@@ -5955,6 +5987,22 @@
       "date": "2026-10-23",
       "score": 1,
       "bodyCharacters": 1035,
+      "paragraphs": 6,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
+      "slug": "v-turkestanskoy-oblasti-sozdayut-pervyj-poselok-zhivotnovodov-s-myasokombinatom-i-lgotnym-kreditovan",
+      "title": "В Туркестанской области создают первый поселок животноводов с мясокомбинатом и льготным кредитованием",
+      "region": "kz",
+      "date": "2026-12-19",
+      "score": 1,
+      "bodyCharacters": 1444,
       "paragraphs": 6,
       "issues": [
         {
