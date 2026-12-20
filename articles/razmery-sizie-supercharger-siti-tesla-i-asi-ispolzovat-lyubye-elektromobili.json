@@ -1,0 +1,59 @@
+{
+  "region": "global",
+  "slug": "razmery-sizie-supercharger-siti-tesla-i-asi-ispolzovat-lyubye-elektromobili",
+  "title": "Tesla расширяет глобальную сеть Supercharger: как пользоваться зарядками для всех электромобилей",
+  "description": "Tesla владеет сетью быстрых зарядных устройств Supercharger, расположенных по всему миру. С 2023 года компания открыла доступ к большинству зарядок и другим брендам электрокаров. В статье рассказывается о типах зарядных станций и условиях использования для электромобилей не только Tesla.",
+  "date": "2026-12-20",
+  "category": "технологии",
+  "sections": [
+    {
+      "heading": "Масштабы и мощность сети Supercharger Tesla",
+      "paragraphs": [
+        "Сеть Tesla Supercharger включает более 80 тысяч быстрых зарядных устройств, расположенных по всему миру — в Северной Америке, Европе, Азии, на Ближнем Востоке и в Латинской Америке.",
+        "В 2025 году сеть обеспечила потребление электроэнергии в 6,7 ТВт·ч, что превосходит суммарный объем вне Китая у всех остальных быстрых зарядных систем.",
+        "Зарядки обеспечивают максимальную мощность до 325 кВт, что значительно превышает возможности обычных домашних зарядных устройств."
+      ]
+    },
+    {
+      "heading": "Типы зарядных станций Tesla и их совместимость",
+      "paragraphs": [
+        "Сеть Supercharger включает три типа станций: Tesla-only, All EVs и NACS (North American Charging System).",
+        "Tesla-only станции предназначены исключительно для автомобилей Tesla.",
+        "Станции All EVs совместимы с электромобилями, оснащёнными портом CCS1, для которых может потребоваться адаптер, приобретаемый отдельно.",
+        "NACS-станции работают с электромобилями, оснащёнными портом NACS, который становится всё более распространённым среди производителей."
+      ]
+    },
+    {
+      "heading": "Совместимые электромобили",
+      "paragraphs": [
+        "NACS-порт поддерживают такие производители, как Acura, Audi, BMW, Ford, General Motors, Genesis, Honda, Hyundai, Jaguar Land Rover, Kia, Lucid, Mercedes-Benz, Nissan, Polestar, Porsche, Rivian, Stellantis, Subaru, Toyota, Volkswagen и Volvo.",
+        "Для старых моделей электромобилей могут потребоваться специальные адаптеры для подключения к сети Tesla."
+      ]
+    },
+    {
+      "heading": "Как найти и оплатить зарядку Supercharger",
+      "paragraphs": [
+        "Для поиска ближайшей станции Tesla предлагает официальный сайт с картой и мобильное приложение для iOS и Android.",
+        "Через приложение можно добавить данные автомобиля, выбрать станцию и оплатить зарядку напрямую со смартфона.",
+        "Цены зависят от местоположения и времени суток, возможны дополнительные сборы за пиковую нагрузку и задержку на станции.",
+        "Водители электромобилей других брендов могут получить доступ к сниженным тарифам, оформив специальное членство в сети Supercharger."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "How big is Tesla's Supercharger network (and can any EV use it)?",
+      "url": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is/",
+      "published": "2026-12-19"
+    }
+  ],
+  "publishedAt": "2026-12-20T02:14:49.745Z",
+  "image": {
+    "url": "https://www.engadget.com/img/gallery/how-big-is-teslas-supercharger-network-and-can-any-ev-use-it/intro-1796916459.jpg",
+    "source": "https://www.engadget.com/2345322/how-big-teslas-supercharger-network-is/",
+    "credit": "Alec Hively",
+    "license": "Лицензия не проверена",
+    "alt": "A series of Teslas, colored white, red and black, charge beneath a canopy at a Tesla Supercharger station.",
+    "verified": true
+  }
+}
