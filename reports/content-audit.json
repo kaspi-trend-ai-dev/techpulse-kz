@@ -1,16 +1,16 @@
 {
   "summary": {
-    "scanned": 1766,
-    "validJson": 1766,
+    "scanned": 1793,
+    "validJson": 1793,
     "invalidJson": 0,
     "reviewRecommended": 23,
     "highPriority": 1,
     "duplicateCandidates": 0,
     "issueTypes": {
-      "depth": 100,
+      "depth": 101,
       "quality": 3,
-      "specificity": 125,
-      "metadata": 203,
+      "specificity": 127,
+      "metadata": 205,
       "local": 3
     }
   },
@@ -1627,6 +1627,22 @@
       ]
     },
     {
+      "slug": "tennisistka-zhibek-kulambaeva-vpervye-sygraet-v-osnove-australian-open",
+      "title": "Жибек Куламбаева впервые сыграет в основной сетке Australian Open-2027",
+      "region": "kz",
+      "date": "2026-12-21",
+      "score": 3,
+      "bodyCharacters": 639,
+      "paragraphs": 4,
+      "issues": [
+        {
+          "type": "depth",
+          "weight": 3,
+          "message": "Менее 700 знаков основного текста"
+        }
+      ]
+    },
+    {
       "slug": "teplovoz-stolknulsya-s-gruzovikom-v-aktau",
       "title": "Тепловоз получил серьёзные повреждения после столкновения с грузовиком в Актау",
       "region": "kz",
@@ -2118,6 +2134,22 @@
       "date": "2026-10-31",
       "score": 2,
       "bodyCharacters": 785,
+      "paragraphs": 4,
+      "issues": [
+        {
+          "type": "specificity",
+          "weight": 2,
+          "message": "Нет числовых данных при коротком материале (проверить вручную)"
+        }
+      ]
+    },
+    {
+      "slug": "almaty-uberut-skandalnuyu-skulpturu-poraleu-posle-nezhelatelnoj-reakcii",
+      "title": "В Алматы демонтируют скандальную скульптуру «Өрлеу» после резкой реакции горожан",
+      "region": "kz",
+      "date": "2026-12-21",
+      "score": 2,
+      "bodyCharacters": 1016,
       "paragraphs": 4,
       "issues": [
         {
@@ -3677,6 +3709,22 @@
       ]
     },
     {
+      "slug": "us-senate-zhestko-ogranichila-eksport-proizvodstva-mikroskhem-k-kitayu",
+      "title": "Сенат США ужесточил экспортные ограничения на передовые микросхемы в Китай и другие страны",
+      "region": "global",
+      "date": "2026-12-21",
+      "score": 2,
+      "bodyCharacters": 921,
+      "paragraphs": 5,
+      "issues": [
+        {
+          "type": "specificity",
+          "weight": 2,
+          "message": "Нет числовых данных при коротком материале (проверить вручную)"
+        }
+      ]
+    },
+    {
       "slug": "v-almaty-ostalis-opasnye-yamy-posle-ukladki-novogo-asfalta",
       "title": "В Алматы водителей предупредили об опасных ямах после обновления асфальта на улице Саина",
       "region": "kz",
@@ -4019,6 +4067,22 @@
       "date": "2026-11-02",
       "score": 1,
       "bodyCharacters": 1053,
+      "paragraphs": 4,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
+      "slug": "almaty-zazhgli-novogodnie-elki-po-vsem-rayonam",
+      "title": "В Алматы зажгли новогодние елки во всех восьми районах города",
+      "region": "kz",
+      "date": "2026-12-21",
+      "score": 1,
+      "bodyCharacters": 936,
       "paragraphs": 4,
       "issues": [
         {
@@ -4771,6 +4835,22 @@
       "date": "2026-11-02",
       "score": 1,
       "bodyCharacters": 2050,
+      "paragraphs": 8,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
+      "slug": "kak-kazahstan-razvivaet-infrastrukturu-iskusstvennogo-intellekta-i-podgotavlivaetsya-k-izmeneniyam-n",
+      "title": "Казахстан усиливает инфраструктуру ИИ и готовится к изменению рынка труда",
+      "region": "kz",
+      "date": "2026-12-20",
+      "score": 1,
+      "bodyCharacters": 1472,
       "paragraphs": 8,
       "issues": [
         {
