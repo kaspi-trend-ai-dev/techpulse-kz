@@ -1,0 +1,44 @@
+{
+  "region": "global",
+  "slug": "senate-prinyal-zakonoproekt-o-zhestkom-kontrolie-eksporta-chipov-dlya-ii-v-ssha",
+  "title": "Сенат США единогласно проголосовал за законопроект о контроле экспорта чипов для ИИ на фоне обеспокоенности Китаем",
+  "description": "Американский Сенат единогласно поддержал законопроект, направленный на ужесточение контроля экспорта продвинутых чипов для искусственного интеллекта. Документ предусматривает меры по отслеживанию местонахождения продукции и усилению контроля экспорта.",
+  "date": "2026-12-21",
+  "category": "бизнес",
+  "sections": [
+    {
+      "heading": "Основные положения законопроекта",
+      "paragraphs": [
+        "Сенат США единогласно проголосовал за законопроект Export Controls Modernization Act of 2026, который направлен на ужесточение контроля над экспортом продвинутых чипов для искусственного интеллекта. В частности, законопроект предусматривает обязательство производителей отслеживать местонахождение своих чипов для борьбы с нелегальной контрабандой."
+      ]
+    },
+    {
+      "heading": "Политический контекст и поддержка законопроекта",
+      "paragraphs": [
+        "Законопроект объединяет элементы нескольких инициатив, включая AI Overwatch Act, Chip Security Act и MATCH Act. Сенаторы отметили, что эти меры необходимы для защиты технологического лидерства США и предотвращения попадания передовых технологий в руки соперников, в первую очередь Китая."
+      ]
+    },
+    {
+      "heading": "Дальнейшие шаги и реакция",
+      "paragraphs": [
+        "Законопроект был принят Сенатом в тот же день, когда его представил сенатор Том Коттон. Палата представителей планирует рассмотреть аналогичный документ в ближайшее время. Сенаторы подчеркнули важность усиления экспортного контроля для национальной безопасности."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Senate unanimously passes bill to curb AI chip exports amid China concerns",
+      "url": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
+      "published": "2026-12-21"
+    }
+  ],
+  "publishedAt": "2026-12-21T16:12:22.026Z",
+  "image": {
+    "url": "https://www.engadget.com/img/gallery/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/intro-1797856373.jpg",
+    "source": "https://www.engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/",
+    "credit": "Kris Holt",
+    "license": "Лицензия не проверена",
+    "alt": "US and China flags on a processor.",
+    "verified": true
+  }
+}
