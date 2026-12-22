@@ -1,16 +1,16 @@
 {
   "summary": {
-    "scanned": 1793,
-    "validJson": 1793,
+    "scanned": 1812,
+    "validJson": 1812,
     "invalidJson": 0,
-    "reviewRecommended": 23,
+    "reviewRecommended": 24,
     "highPriority": 1,
     "duplicateCandidates": 0,
     "issueTypes": {
-      "depth": 101,
+      "depth": 103,
       "quality": 3,
-      "specificity": 127,
-      "metadata": 205,
+      "specificity": 129,
+      "metadata": 207,
       "local": 3
     }
   },
@@ -70,6 +70,32 @@
           "type": "quality",
           "weight": 4,
           "message": "Article lacks sufficient sourced detail (less than 450 characters of body text)"
+        }
+      ]
+    },
+    {
+      "slug": "sneg-i-moroz-v-alkmaty-i-shymkente-zaderzhki-reysov-iz-za-nepogody-22-dekabrya",
+      "title": "Аэропорт Алматы предупредил пассажиров о задержках рейсов из-за непогоды",
+      "region": "kz",
+      "date": "2026-12-22",
+      "score": 7,
+      "bodyCharacters": 459,
+      "paragraphs": 2,
+      "issues": [
+        {
+          "type": "depth",
+          "weight": 3,
+          "message": "Менее 700 знаков основного текста"
+        },
+        {
+          "type": "depth",
+          "weight": 2,
+          "message": "Меньше трёх содержательных абзацев"
+        },
+        {
+          "type": "specificity",
+          "weight": 2,
+          "message": "Нет числовых данных при коротком материале (проверить вручную)"
         }
       ]
     },
@@ -3326,6 +3352,22 @@
       ]
     },
     {
+      "slug": "podzemnyy-parking-zhilogo-doma-zagorelsya-v-astane-evakuaciya-zhilcov",
+      "title": "В Астане загорелся подземный паркинг жилого дома: жильцов оперативно эвакуируют",
+      "region": "kz",
+      "date": "2026-12-22",
+      "score": 2,
+      "bodyCharacters": 951,
+      "paragraphs": 4,
+      "issues": [
+        {
+          "type": "specificity",
+          "weight": 2,
+          "message": "Нет числовых данных при коротком материале (проверить вручную)"
+        }
+      ]
+    },
+    {
       "slug": "pozdravitelnyy-kontsert-v-almaty-ko-dnyu-respubliki-2026",
       "title": "В Алматы зажегся праздничный концерт ко Дню Республики: сцена объединила ярких артистов и новые постановки",
       "region": "kz",
@@ -4227,6 +4269,22 @@
       "date": "2026-10-22",
       "score": 1,
       "bodyCharacters": 1294,
+      "paragraphs": 6,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
+      "slug": "astanchanka-poluchila-hyundai-santa-fe-v-izyskannoy-aktsii-mega",
+      "title": "Счастье на колесах: жительница Астаны выиграла Hyundai Santa Fe в юбилейной акции MEGA",
+      "region": "kz",
+      "date": "2026-12-21",
+      "score": 1,
+      "bodyCharacters": 1611,
       "paragraphs": 6,
       "issues": [
         {
@@ -6036,6 +6094,22 @@
       "score": 1,
       "bodyCharacters": 1121,
       "paragraphs": 4,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
+      "slug": "v-kitae-izgotovili-ustoichivye-k-morozam-poezda-dlya-metro-almaty",
+      "title": "В Китае создали морозостойкие поезда для метро Алматы с улучшенной системой безопасности",
+      "region": "kz",
+      "date": "2026-12-21",
+      "score": 1,
+      "bodyCharacters": 1707,
+      "paragraphs": 6,
       "issues": [
         {
           "type": "metadata",
