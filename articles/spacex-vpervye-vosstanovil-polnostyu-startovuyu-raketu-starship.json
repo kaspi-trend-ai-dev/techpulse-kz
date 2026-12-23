@@ -1,0 +1,47 @@
+{
+  "region": "global",
+  "slug": "spacex-vpervye-vosstanovil-polnostyu-startovuyu-raketu-starship",
+  "title": "SpaceX впервые полностью восстановила космический корабль Starship после запуска",
+  "description": "Компания SpaceX успешно выполнила редкую операцию по поимке почти целиком ракеты-носителя Starship после её 16-го орбитального полёта. Это значимый шаг к полной многоразовости ракеты и снижению стоимости космических запусков.",
+  "date": "2026-12-24",
+  "category": "технологии",
+  "sections": [
+    {
+      "heading": "Уникальная поимка и возвращение Starship",
+      "paragraphs": [
+        "SpaceX успешно поймала весь стартовый комплекс Starship во время 16-го тестового полёта. Ранее, во время 15-го полёта, бустер Super Heavy не смог завершить тормозной манёвр и упал в океан.",
+        "На 16-м полёте многофункциональный кран Mechazilla на стартовой площадке в Техасе поймал бустер через несколько минут после старта."
+      ]
+    },
+    {
+      "heading": "Рекордный 22-часовой орбитальный полёт и успешное возвращение",
+      "paragraphs": [
+        "Starship поднялся на орбиту, провёл в ней около 22 часов, развернул 24 спутника Starlink V3 и затем выполнил торможение и посадку на стартовую площадку SpaceX в Техасе.",
+        "Elon Musk сообщил, что оба этапа — бустер и корабль — находятся в хорошем состоянии и будут использованы повторно. Точная дата следующего запуска пока не объявлена."
+      ]
+    },
+    {
+      "heading": "Значение для космической индустрии",
+      "paragraphs": [
+        "Первый успешный полный возврат Starship и Super Heavy — важный шаг к достижению многоразовости ракет, что позволит снизить стоимость запусков.",
+        "Поимка ракеты на стартовой площадке может ускорить подготовку к повторным запускам по сравнению с посадками в воду."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "SpaceX recovers its entire Starship launch vehicle for the first time",
+      "url": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
+      "published": "2026-12-23"
+    }
+  ],
+  "publishedAt": "2026-12-23T21:36:43.088Z",
+  "image": {
+    "url": "https://www.engadget.com/img/gallery/spacex-recovers-its-entire-starship-launch-system-for-the-first-time/intro-1797989894.jpg",
+    "source": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
+    "credit": "Mariella Moon",
+    "license": "Лицензия не проверена",
+    "alt": "A launch vehicle catching a rocket.",
+    "verified": true
+  }
+}
