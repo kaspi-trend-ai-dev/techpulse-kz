@@ -1,7 +1,7 @@
 {
   "summary": {
-    "scanned": 1824,
-    "validJson": 1824,
+    "scanned": 1840,
+    "validJson": 1840,
     "invalidJson": 0,
     "reviewRecommended": 24,
     "highPriority": 1,
@@ -9,8 +9,8 @@
     "issueTypes": {
       "depth": 103,
       "quality": 3,
-      "specificity": 129,
-      "metadata": 209,
+      "specificity": 130,
+      "metadata": 211,
       "local": 3
     }
   },
@@ -3538,6 +3538,22 @@
       ]
     },
     {
+      "slug": "sam-altman-predlagaet-sozdanie-novogo-agentstva-dlya-bezopasnosti-ii",
+      "title": "Сам Альтман предложил создать новое федеральное агентство для контроля безопасности искусственного интеллекта",
+      "region": "global",
+      "date": "2026-12-24",
+      "score": 2,
+      "bodyCharacters": 1163,
+      "paragraphs": 7,
+      "issues": [
+        {
+          "type": "specificity",
+          "weight": 2,
+          "message": "Нет числовых данных при коротком материале (проверить вручную)"
+        }
+      ]
+    },
+    {
       "slug": "skandal-v-pavlodare-trener-iz-shymkenta-udaril-i-byl-diskvalificirovan",
       "title": "Скандал в Павлодаре: тренер из Шымкента ударил юную волейболистку и получил дисквалификацию",
       "region": "kz",
@@ -5607,6 +5623,22 @@
       ]
     },
     {
+      "slug": "rekordnyj-rost-chastnogo-obrazovaniya-v-kazahstane-ot-shkol-k-ekosistemam",
+      "title": "Рынок частного образования в Казахстане вырос почти в 4 раза и переходит к экосистемному формату",
+      "region": "kz",
+      "date": "2026-12-24",
+      "score": 1,
+      "bodyCharacters": 1986,
+      "paragraphs": 9,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
       "slug": "review-carrie-pryamushchaya-remiks-televizionnyy-miniserial",
       "title": "«Кэрри»: торжественный ремикс с одной серьёзной ошибкой в новом мини-сериале",
       "region": "global",
@@ -5694,6 +5726,22 @@
       "score": 1,
       "bodyCharacters": 1462,
       "paragraphs": 7,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
+      "slug": "shkolniku-avtomehaniku-iz-astany-predlozhili-besplatnoe-obuchenie",
+      "title": "Молодому автомеханику из Астаны предложили бесплатное обучение на автозаводе в Костанае",
+      "region": "kz",
+      "date": "2026-12-24",
+      "score": 1,
+      "bodyCharacters": 1233,
+      "paragraphs": 6,
       "issues": [
         {
           "type": "metadata",
