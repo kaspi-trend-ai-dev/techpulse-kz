@@ -1,7 +1,7 @@
 {
   "summary": {
-    "scanned": 1840,
-    "validJson": 1840,
+    "scanned": 1858,
+    "validJson": 1858,
     "invalidJson": 0,
     "reviewRecommended": 24,
     "highPriority": 1,
@@ -9,8 +9,8 @@
     "issueTypes": {
       "depth": 103,
       "quality": 3,
-      "specificity": 130,
-      "metadata": 211,
+      "specificity": 131,
+      "metadata": 212,
       "local": 3
     }
   },
@@ -2202,6 +2202,22 @@
       ]
     },
     {
+      "slug": "almaty-zapustit-servis-otslejivanija-skoroj-pomoshhi",
+      "title": "Алматы готовится запустить уникальный сервис отслеживания машин скорой помощи",
+      "region": "kz",
+      "date": "2026-12-25",
+      "score": 2,
+      "bodyCharacters": 1106,
+      "paragraphs": 6,
+      "issues": [
+        {
+          "type": "specificity",
+          "weight": 2,
+          "message": "Нет числовых данных при коротком материале (проверить вручную)"
+        }
+      ]
+    },
+    {
       "slug": "android-vzyat-fonar-bez-razblokirovki",
       "title": "Как включить фонарик на Android без разблокировки — быстро и удобно",
       "region": "global",
@@ -4382,6 +4398,22 @@
       "score": 1,
       "bodyCharacters": 1510,
       "paragraphs": 8,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
+      "slug": "bolshie-kompensacii-postradavshim-ot-prestupleniy-v-kazakhstane-i-uproshchenie-procedury",
+      "title": "Компенсации пострадавшим от преступлений в Казахстане могут увеличиться вдвое — названы новые суммы и меры упрощения",
+      "region": "kz",
+      "date": "2026-12-25",
+      "score": 1,
+      "bodyCharacters": 1660,
+      "paragraphs": 6,
       "issues": [
         {
           "type": "metadata",
