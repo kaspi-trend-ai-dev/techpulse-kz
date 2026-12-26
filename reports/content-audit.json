@@ -1,16 +1,16 @@
 {
   "summary": {
-    "scanned": 1858,
-    "validJson": 1858,
+    "scanned": 1888,
+    "validJson": 1888,
     "invalidJson": 0,
     "reviewRecommended": 24,
     "highPriority": 1,
     "duplicateCandidates": 0,
     "issueTypes": {
-      "depth": 103,
+      "depth": 104,
       "quality": 3,
-      "specificity": 131,
-      "metadata": 212,
+      "specificity": 132,
+      "metadata": 216,
       "local": 3
     }
   },
@@ -589,6 +589,22 @@
           "type": "quality",
           "weight": 4,
           "message": "2/6 paragraphs use generic filler instead of source-specific facts"
+        }
+      ]
+    },
+    {
+      "slug": "aeroflot-prekratil-polety-v-shymkent-i-aktau-s-yanvarya-2027",
+      "title": "Аэрофлот отменит рейсы в Шымкент и временно приостановит полёты в Актау с января 2027",
+      "region": "kz",
+      "date": "2026-12-26",
+      "score": 3,
+      "bodyCharacters": 681,
+      "paragraphs": 4,
+      "issues": [
+        {
+          "type": "depth",
+          "weight": 3,
+          "message": "Менее 700 знаков основного текста"
         }
       ]
     },
@@ -2400,6 +2416,22 @@
       "date": "2026-10-28",
       "score": 2,
       "bodyCharacters": 758,
+      "paragraphs": 4,
+      "issues": [
+        {
+          "type": "specificity",
+          "weight": 2,
+          "message": "Нет числовых данных при коротком материале (проверить вручную)"
+        }
+      ]
+    },
+    {
+      "slug": "beeline-otreagiroval-na-massovyy-vzlom-routerov-v-kazakhstane",
+      "title": "Beeline объяснил массовую смену названий Wi-Fi сетей на ‘Beeline Hacked’ в Казахстане",
+      "region": "kz",
+      "date": "2026-12-26",
+      "score": 2,
+      "bodyCharacters": 1031,
       "paragraphs": 4,
       "issues": [
         {
@@ -4791,6 +4823,22 @@
       ]
     },
     {
+      "slug": "gornolyzhnyy-otdykh-v-almaty-za-15-tys-tenge-novyy-kurort-almaty-superski",
+      "title": "В Алматы запускают горнолыжный курорт Almaty SuperSki с дневным ски-пассом за 15 тысяч тенге",
+      "region": "kz",
+      "date": "2026-12-25",
+      "score": 1,
+      "bodyCharacters": 1122,
+      "paragraphs": 6,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
       "slug": "ino-stranec-snyat-s-reisa-iz-za-shutki-o-bombe-v-astane",
       "title": "Иностранца сняли с рейса в аэропорту Астаны из-за шутки о взрывном устройстве",
       "region": "kz",
@@ -5246,6 +5294,22 @@
       "score": 1,
       "bodyCharacters": 1685,
       "paragraphs": 6,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
+      "slug": "mirovye-zvezdy-i-istoricheskie-turniry-glavnye-sportivnye-sobytiya-goda-v-kazahstane",
+      "title": "Казахстан стал эпицентром мирового спорта: фехтование, теннис и киберспорт объединили звёзд планеты",
+      "region": "kz",
+      "date": "2026-12-26",
+      "score": 1,
+      "bodyCharacters": 2526,
+      "paragraphs": 10,
       "issues": [
         {
           "type": "metadata",
@@ -6087,6 +6151,22 @@
       ]
     },
     {
+      "slug": "v-aktobe-predstavili-14-innovacionnyh-proektov-dlya-razvitiya-nauki-i-proizvodstva",
+      "title": "В Актобе представили 14 инновационных проектов, направленных на развитие науки и внедрение в производство",
+      "region": "kz",
+      "date": "2026-12-25",
+      "score": 1,
+      "bodyCharacters": 2115,
+      "paragraphs": 7,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
       "slug": "v-almaty-otkrylas-it-konferenciya-halyk-oiy-tech-2026-s-voprosami-iskusstvennogo-intellekta-i-fintek",
       "title": "В Алматы прошла масштабная IT-конференция Halyk OIY Tech с участием 500 специалистов",
       "region": "kz",
@@ -6110,6 +6190,22 @@
       "score": 1,
       "bodyCharacters": 1492,
       "paragraphs": 6,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
+      "slug": "v-almaty-skoroo-otkroyut-sovremennuyu-meditsinskuyu-polikliniku-s-iskusstvennym-intellektom",
+      "title": "В Алматы готовят к открытию новую поликлинику с искусственным интеллектом и центром амбулаторной хирургии",
+      "region": "kz",
+      "date": "2026-12-26",
+      "score": 1,
+      "bodyCharacters": 1329,
+      "paragraphs": 5,
       "issues": [
         {
           "type": "metadata",
