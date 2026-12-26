@@ -1,0 +1,40 @@
+{
+  "region": "global",
+  "slug": "tesla-pervaya-dostavka-cybercab-privatnomu-klientu-2026",
+  "title": "Tesla совершила первую поставку полностью автономного Cybercab частному клиенту",
+  "description": "В конце 2026 года Tesla выполнила первую в истории доставку модели Cybercab для внешнего покупателя — владельца клуба Tesla в Остине. Эта новинка не имеет руля и педалей, управляется полностью самостоятельно, однако её эксплуатация ограничена геозонами и требует ежемесячной подписки.",
+  "date": "2026-12-26",
+  "category": "технологии",
+  "sections": [
+    {
+      "heading": "История первой доставки Tesla Cybercab клиенту",
+      "paragraphs": [
+        "Tesla начала продавать Cybercab — новый электрический автономный автомобиль без руля и педалей — частным покупателям с ноября 2026 года. Основатель Tesla Owners Club of Austin первым получил новинку, которую лично показал в видео, где Cybercab самостоятельно подъехал и припарковался у дома.",
+        "Генеральный директор Tesla Илон Маск подтвердил, что это первая в истории поставка Cybercab для использования не компанией, а индивидуальным владельцем."
+      ]
+    },
+    {
+      "heading": "Особенности и ограничения Cybercab",
+      "paragraphs": [
+        "Стоимость Cybercab составляет $29 990. Для использования автомобиля владелец обязан платить ежемесячную подписку на автономное вождение стоимостью $299.",
+        "Роботакси работает исключительно в ограниченных геозонах, включая Тампу во Флориде и несколько городов Техаса, включая Остин, где и проживает новый владелец. Автомобиль не может заряжаться дома напрямую, поэтому он самостоятельно едет к станции Supercharger для подзарядки, где его подключает оператор, а затем возвращается обратно."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Tesla makes its first Cybercab delivery to an external customer",
+      "url": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
+      "published": "2026-12-24"
+    }
+  ],
+  "publishedAt": "2026-12-25T23:58:58.829Z",
+  "image": {
+    "url": "https://www.engadget.com/img/gallery/tesla-makes-its-first-cybercab-delivery-to-an-external-customer/intro-1798104342.jpg",
+    "source": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
+    "credit": "Mariella Moon",
+    "license": "Лицензия не проверена",
+    "alt": "A person putting a guitar in the trunk of a golden car.",
+    "verified": true
+  }
+}
