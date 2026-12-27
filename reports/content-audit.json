@@ -1,7 +1,7 @@
 {
   "summary": {
-    "scanned": 1888,
-    "validJson": 1888,
+    "scanned": 1908,
+    "validJson": 1908,
     "invalidJson": 0,
     "reviewRecommended": 24,
     "highPriority": 1,
@@ -9,8 +9,8 @@
     "issueTypes": {
       "depth": 104,
       "quality": 3,
-      "specificity": 132,
-      "metadata": 216,
+      "specificity": 133,
+      "metadata": 218,
       "local": 3
     }
   },
@@ -3703,6 +3703,22 @@
       ]
     },
     {
+      "slug": "srazu-treh-snezhnyh-barsov-snyali-na-video-pod-almaty-2026",
+      "title": "Уникальное наблюдение: сразу трёх снежных барсов зафиксировали на видео под Алматы",
+      "region": "kz",
+      "date": "2026-12-26",
+      "score": 2,
+      "bodyCharacters": 820,
+      "paragraphs": 4,
+      "issues": [
+        {
+          "type": "specificity",
+          "weight": 2,
+          "message": "Нет числовых данных при коротком материале (проверить вручную)"
+        }
+      ]
+    },
+    {
       "slug": "ssha-rassledovala-shpionskuyu-shemyu-ispolzovaniya-ai-kompanii-v-okruzhenii-nvidia",
       "title": "США раскрыли шпионскую схему возле руководства Nvidia, связанной с китайской компанией",
       "region": "global",
@@ -3758,6 +3774,22 @@
       "score": 2,
       "bodyCharacters": 1141,
       "paragraphs": 5,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 2,
+          "message": "Заголовок слишком длинный"
+        }
+      ]
+    },
+    {
+      "slug": "top-automotive-transportation-space-defense-tech-startups-disrupt-2026",
+      "title": "Лучшие стартапы в области авто, транспорта, космоса и обороны представили впечатляющие технологии на Disrupt Startup Battlefield 2026",
+      "region": "global",
+      "date": "2026-12-26",
+      "score": 2,
+      "bodyCharacters": 1469,
+      "paragraphs": 8,
       "issues": [
         {
           "type": "metadata",
@@ -5411,6 +5443,22 @@
           "type": "metadata",
           "weight": 1,
           "message": "Регион не указан"
+        }
+      ]
+    },
+    {
+      "slug": "novye-pravila-vvoza-avtomobiley-v-kazahstane-ustanavlivayut-znachitelnye-posledstviya-dlya-pokupatel",
+      "title": "Новые жесткие правила ввоза авто в Казахстане вызвали рост расходов на миллионы тенге",
+      "region": "kz",
+      "date": "2026-12-27",
+      "score": 1,
+      "bodyCharacters": 1745,
+      "paragraphs": 7,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
         }
       ]
     },
