@@ -1,0 +1,40 @@
+{
+  "region": "global",
+  "slug": "microsoft-edge-chitaet-statyi-vslukh-150-golosami-na-64-yazykakh",
+  "title": "Microsoft Edge научился читать статьи вслух на 150 голосах и 64 языках",
+  "description": "Браузер Microsoft Edge обзавёлся встроенной функцией Read Aloud, которая способна озвучивать текст веб-страниц на 150 голосах и 64 языках, включая офлайн-режим с ограниченным набором голосов.",
+  "date": "2026-12-27",
+  "category": "технологии",
+  "sections": [
+    {
+      "heading": "Новая функция голосового чтения в Microsoft Edge",
+      "paragraphs": [
+        "Microsoft Edge представил встроенную функцию Read Aloud — текст в браузере теперь можно прослушивать, не читая визуально. Технология поддерживает почти 150 вариантов голосов на 64 языках. Пользователи могут управлять скоростью чтения и выбирать предпочитаемый голос.",
+        "Read Aloud доступен напрямую с помощью сочетания клавиш Ctrl+Shift+U на Windows или Command+Shift+U на macOS, а также через режим чтения (F9). Есть возможность зачитать выделенный текст с помощью контекстного меню браузера."
+      ]
+    },
+    {
+      "heading": "Преимущества и особенности использования функции",
+      "paragraphs": [
+        "Помимо чтения с веб-страниц, функция работает в офлайн-режиме — но в этом случае выбор голосов ограничен. Это удобно для многозадачности, например, когда человек занят домашними делами или спортом.",
+        "Пользователи мобильных версий Edge на Android и iOS также могут использовать Read Aloud: включить функцию просто — достаточно нажать на иконку книги и динамика в адресной строке. В мобильной версии функция хороша для прослушивания статей в дороге."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Microsoft Edge has a built-in feature that can read your articles out loud",
+      "url": "https://www.engadget.com/2352669/microsoft-edge-built-in-feature-read-articles-out-loud/",
+      "published": "2026-12-26"
+    }
+  ],
+  "publishedAt": "2026-12-27T04:19:52.170Z",
+  "image": {
+    "url": "https://www.engadget.com/img/gallery/microsoft-edge-has-a-built-in-feature-that-can-read-your-articles-out-loud/intro-1797866672.jpg",
+    "source": "https://www.engadget.com/2352669/microsoft-edge-built-in-feature-read-articles-out-loud/",
+    "credit": "Vincent Arogya",
+    "license": "Лицензия не проверена",
+    "alt": "Microsoft Edge browser logo opened on a smartphone.",
+    "verified": true
+  }
+}
