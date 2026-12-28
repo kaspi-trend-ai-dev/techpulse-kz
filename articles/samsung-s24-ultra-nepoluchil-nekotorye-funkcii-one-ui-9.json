@@ -1,0 +1,40 @@
+{
+  "region": "global",
+  "slug": "samsung-s24-ultra-nepoluchil-nekotorye-funkcii-one-ui-9",
+  "title": "Samsung Galaxy S24 Ultra лишился ряда важных функций One UI 9 несмотря на мощное железо",
+  "description": "Владельцы Samsung Galaxy S24 Ultra получили обновление до One UI 9 на базе Android 17, однако смартфон не обзавелся несколькими заявленными функциями, доступными на S25 и S26 Ultra, хотя аппаратная часть это позволяет.",
+  "date": "2026-12-28",
+  "category": "технологии",
+  "sections": [
+    {
+      "heading": "Отсутствующие возможности и детали обновления",
+      "paragraphs": [
+        "Samsung выпустил One UI 9 – новую оболочку на базе Android 17 – для Galaxy S24 Ultra, но она лишена ряда функций, которые доступны на более новых моделях S25 и S26 Ultra. Среди упущенных опций – Notification highlights (подытоживание и приоритет уведомлений), функция Horizontal lock (горизонтальный замок для видео) и обновленный интерфейс Dual Recording.",
+        "Несмотря на наличие аппаратных возможностей для записи видео в 4K при 120 кадрах в секунду, S24 Ultra не получил расширенные настройки Pro видео с разными частотами кадров, поддерживаются лишь базовые режимы. Также пропали обновленный ночной режим и возможность съёмки в 24 Мп в основном приложении камеры."
+      ]
+    },
+    {
+      "heading": "Особенности, работающие на S24 Ultra, и перспективы обновлений",
+      "paragraphs": [
+        "Положительно, S24 Ultra получил такие функции, как Call Brief, программируемые карты Now Brief и My FanCam. Однако USB webcam mode, позволяющая подключать смартфон в качестве веб-камеры по USB, также не поддерживается на S24 Ultra, доступна лишь для серии S26 и складных моделей.",
+        "Samsung обещает дальнейшие обновления: в разработке находится One UI 9.5 с выпуском ожидаемым в начале 2027 года, возможно, некоторые пропущенные функции появятся в будущем. Пока что пользователям рекомендуют обновить ПО через настройки и следить за новинками."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
+      "url": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/",
+      "published": "2026-12-28"
+    }
+  ],
+  "publishedAt": "2026-12-28T08:50:17.454Z",
+  "image": {
+    "url": "https://www.engadget.com/img/gallery/the-one-ui-9-features-missing-from-the-samsung-galaxy-s24-ultra/intro-1797089613.jpg",
+    "source": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/",
+    "credit": "Isaac Egbon",
+    "license": "Лицензия не проверена",
+    "alt": "Samsung phone One UI 9 welcome screen.",
+    "verified": true
+  }
+}
