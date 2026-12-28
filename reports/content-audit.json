@@ -1,16 +1,16 @@
 {
   "summary": {
-    "scanned": 1908,
-    "validJson": 1908,
+    "scanned": 1924,
+    "validJson": 1924,
     "invalidJson": 0,
     "reviewRecommended": 24,
     "highPriority": 1,
     "duplicateCandidates": 0,
     "issueTypes": {
-      "depth": 104,
+      "depth": 106,
       "quality": 3,
       "specificity": 133,
-      "metadata": 218,
+      "metadata": 220,
       "local": 3
     }
   },
@@ -1208,6 +1208,22 @@
       ]
     },
     {
+      "slug": "kazahstanskiy-kibersportsmen-v-osnovnom-sostave-team-spirit",
+      "title": "Казахстанский киберспортсмен Даниэль Агеев вошёл в основной состав Team Spirit",
+      "region": "kz",
+      "date": "2026-12-28",
+      "score": 3,
+      "bodyCharacters": 680,
+      "paragraphs": 6,
+      "issues": [
+        {
+          "type": "depth",
+          "weight": 3,
+          "message": "Менее 700 знаков основного текста"
+        }
+      ]
+    },
+    {
       "slug": "kazahstanskiy-tyazheloatlet-ilya-ilin-otpravilsya-na-otdyh-na-ostrov-v-vetname",
       "title": "Илья Ильин поделился яркими семейными моментами с отдыха на острове Фукуок",
       "region": "kz",
@@ -1458,6 +1474,22 @@
       "date": "2026-10-29",
       "score": 3,
       "bodyCharacters": 649,
+      "paragraphs": 4,
+      "issues": [
+        {
+          "type": "depth",
+          "weight": 3,
+          "message": "Менее 700 знаков основного текста"
+        }
+      ]
+    },
+    {
+      "slug": "pozhar-v-almaty-na-severnom-koltse-spasenie-torgovyh-butikov",
+      "title": "Пожар в Алматы на Северном кольце: спасли торговые бутики и предотвратили распространение огня",
+      "region": "kz",
+      "date": "2026-12-28",
+      "score": 3,
+      "bodyCharacters": 676,
       "paragraphs": 4,
       "issues": [
         {
@@ -5495,6 +5527,22 @@
       ]
     },
     {
+      "slug": "novyy-aeroport-otkryli-v-zaisane-subcidii-poluchat-yezdy-v-astanu-i-almaty",
+      "title": "В Зайсане открыли новый аэропорт с субсидированными билетами в Астану и Алматы",
+      "region": "kz",
+      "date": "2026-12-27",
+      "score": 1,
+      "bodyCharacters": 1180,
+      "paragraphs": 4,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
       "slug": "novyy-nauchno-educativnyy-hab-v-pavlodare-otkryvaet-dveri-dlya-studentov",
       "title": "В Павлодаре открылся новый научно-образовательный хаб BEKTUROV HUB для студентов",
       "region": "kz",
@@ -6237,6 +6285,22 @@
       "date": "2026-10-29",
       "score": 1,
       "bodyCharacters": 1492,
+      "paragraphs": 6,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
+      "slug": "v-almaty-planiruyut-otkryt-19-novyh-mediczinskih-centrov-v-2027",
+      "title": "В Алматы откроют 19 новых профильных медицинских центров и модернизируют помощь",
+      "region": "kz",
+      "date": "2026-12-27",
+      "score": 1,
+      "bodyCharacters": 1083,
       "paragraphs": 6,
       "issues": [
         {
