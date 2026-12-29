@@ -1,7 +1,7 @@
 {
   "summary": {
-    "scanned": 1924,
-    "validJson": 1924,
+    "scanned": 1941,
+    "validJson": 1941,
     "invalidJson": 0,
     "reviewRecommended": 24,
     "highPriority": 1,
@@ -10,7 +10,7 @@
       "depth": 106,
       "quality": 3,
       "specificity": 133,
-      "metadata": 220,
+      "metadata": 225,
       "local": 3
     }
   },
@@ -5223,6 +5223,22 @@
       ]
     },
     {
+      "slug": "kazan-avtopromyshlennost-proizvodstvo-rost-2026",
+      "title": "Производство автомобилей в Казахстане выросло почти на 30% за 11 месяцев 2026 года",
+      "region": "kz",
+      "date": "2026-12-29",
+      "score": 1,
+      "bodyCharacters": 1015,
+      "paragraphs": 4,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
       "slug": "konsress-po-vnutrennej-meditsine-v-almaty-obedinil-spetsialistov-dlya-sovmestnogo-lecheniya",
       "title": "В Алматы стартовал Конгресс врачей внутренней медицины с международным участием",
       "region": "kz",
@@ -5767,6 +5783,22 @@
       ]
     },
     {
+      "slug": "pozhar-v-novom-vip-ryadu-rynka-kenzhehan-2-v-almaty-polnostyu-likvidirovan",
+      "title": "В Алматы полностью потушили пожар в новом VIP-ряду рынка «Кенжехан-2»",
+      "region": "kz",
+      "date": "2026-12-28",
+      "score": 1,
+      "bodyCharacters": 952,
+      "paragraphs": 6,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
       "slug": "pozhar-v-podzemnom-parkinge-angliyskiy-kvartal-astana",
       "title": "В Астане вспыхнул пожар в подземном паркинге жилого квартала — появились новые подробности",
       "region": "kz",
@@ -6071,6 +6103,22 @@
       ]
     },
     {
+      "slug": "starlink-v-poezde-pavlodar-almaty-otograet-sliv-tualeta-2026",
+      "title": "В поезде Павлодар – Алматы с Starlink отогревали слив туалета: настоящий вызов комфорту",
+      "region": "kz",
+      "date": "2026-12-29",
+      "score": 1,
+      "bodyCharacters": 1085,
+      "paragraphs": 6,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
       "slug": "startups-dont-need-to-go-viral-to-win-customers",
       "title": "Стартапам не обязательно становиться вирусными, чтобы завоевать клиентов",
       "region": "global",
@@ -6263,6 +6311,22 @@
       ]
     },
     {
+      "slug": "v-almaty-dobavyat-450-novykh-platnykh-parkovok-dlya-smagcheniya-defitsita-mest",
+      "title": "В Алматы добавят 450 новых платных парковок для смягчения дефицита мест",
+      "region": "kz",
+      "date": "2026-12-28",
+      "score": 1,
+      "bodyCharacters": 939,
+      "paragraphs": 4,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
       "slug": "v-almaty-otkrylas-it-konferenciya-halyk-oiy-tech-2026-s-voprosami-iskusstvennogo-intellekta-i-fintek",
       "title": "В Алматы прошла масштабная IT-конференция Halyk OIY Tech с участием 500 специалистов",
       "region": "kz",
@@ -6398,6 +6462,22 @@
       "score": 1,
       "bodyCharacters": 1397,
       "paragraphs": 8,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
+      "slug": "v-kazahstane-poyavilas-novaya-banknota-v-20-tys-tenge-s-unikalnym-dizajnom-sakskogo-stilya",
+      "title": "В Казахстане выпустили новую банкноту 20 тысяч тенге с сакским дизайном",
+      "region": "kz",
+      "date": "2026-12-29",
+      "score": 1,
+      "bodyCharacters": 1117,
+      "paragraphs": 4,
       "issues": [
         {
           "type": "metadata",
