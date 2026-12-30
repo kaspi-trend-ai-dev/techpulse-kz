@@ -1,16 +1,16 @@
 {
   "summary": {
-    "scanned": 1941,
-    "validJson": 1941,
+    "scanned": 1959,
+    "validJson": 1959,
     "invalidJson": 0,
     "reviewRecommended": 24,
     "highPriority": 1,
     "duplicateCandidates": 0,
     "issueTypes": {
-      "depth": 106,
+      "depth": 107,
       "quality": 3,
       "specificity": 133,
-      "metadata": 225,
+      "metadata": 228,
       "local": 3
     }
   },
@@ -2001,6 +2001,22 @@
       "score": 3,
       "bodyCharacters": 597,
       "paragraphs": 3,
+      "issues": [
+        {
+          "type": "depth",
+          "weight": 3,
+          "message": "Менее 700 знаков основного текста"
+        }
+      ]
+    },
+    {
+      "slug": "v-gorah-almaty-spasateli-okazali-pomoshh-postradavshej-19-letnej-devushke",
+      "title": "В горах Алматы спасатели оперативно помогли 19-летней девушке с травмой",
+      "region": "kz",
+      "date": "2026-12-30",
+      "score": 3,
+      "bodyCharacters": 615,
+      "paragraphs": 4,
       "issues": [
         {
           "type": "depth",
@@ -4247,6 +4263,22 @@
       ]
     },
     {
+      "slug": "almaty-industrial-zone-launches-five-projects-employing-345-people-in-2026",
+      "title": "В Алматинской индустриальной зоне запустили пять проектов на 5,8 млрд тенге и создали сотни рабочих мест",
+      "region": "kz",
+      "date": "2026-12-30",
+      "score": 1,
+      "bodyCharacters": 1112,
+      "paragraphs": 4,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
       "slug": "almaty-zazhgli-novogodnie-elki-po-vsem-rayonam",
       "title": "В Алматы зажгли новогодние елки во всех восьми районах города",
       "region": "kz",
@@ -5495,6 +5527,22 @@
       ]
     },
     {
+      "slug": "novogodnie-prazdniki-v-almaty-metro-i-avtobusy-rabotayut-po-specialnomu-grafiku",
+      "title": "Алматы усиливает транспорт и безопасность в новогодние праздники: автобусы и метро работают по особому графику",
+      "region": "kz",
+      "date": "2026-12-30",
+      "score": 1,
+      "bodyCharacters": 1124,
+      "paragraphs": 5,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
       "slug": "novye-pravila-vvoza-avtomobiley-v-kazahstane-ustanavlivayut-znachitelnye-posledstviya-dlya-pokupatel",
       "title": "Новые жесткие правила ввоза авто в Казахстане вызвали рост расходов на миллионы тенге",
       "region": "kz",
@@ -5645,6 +5693,22 @@
       "date": "2026-11-05",
       "score": 1,
       "bodyCharacters": 1558,
+      "paragraphs": 7,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
+      "slug": "openai-zapustila-predlozhenie-po-upravleniyu-razvitiya-iskusstvennogo-intellekta-chto-oznachaet-dlya",
+      "title": "OpenAI предложила ограничить развитие ИИ с помощью нового показателя — что это значит для индустрии",
+      "region": "global",
+      "date": "2026-12-29",
+      "score": 1,
+      "bodyCharacters": 1857,
       "paragraphs": 7,
       "issues": [
         {
