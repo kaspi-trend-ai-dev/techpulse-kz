@@ -1,16 +1,16 @@
 {
   "summary": {
-    "scanned": 1979,
-    "validJson": 1979,
+    "scanned": 1998,
+    "validJson": 1998,
     "invalidJson": 0,
     "reviewRecommended": 24,
     "highPriority": 1,
     "duplicateCandidates": 0,
     "issueTypes": {
-      "depth": 107,
+      "depth": 108,
       "quality": 3,
-      "specificity": 133,
-      "metadata": 232,
+      "specificity": 135,
+      "metadata": 233,
       "local": 3
     }
   },
@@ -1410,6 +1410,22 @@
       "date": "2026-11-03",
       "score": 3,
       "bodyCharacters": 454,
+      "paragraphs": 3,
+      "issues": [
+        {
+          "type": "depth",
+          "weight": 3,
+          "message": "Менее 700 знаков основного текста"
+        }
+      ]
+    },
+    {
+      "slug": "novogodniy-vecher-v-gorah-almaty-spasateli-pomogli-kitayskoy-turistke",
+      "title": "Новогодний вечер в горах Алматы: спасатели оказали помощь туристке из Китая с травмой",
+      "region": "kz",
+      "date": "2027-01-01",
+      "score": 3,
+      "bodyCharacters": 516,
       "paragraphs": 3,
       "issues": [
         {
@@ -2915,6 +2931,22 @@
       ]
     },
     {
+      "slug": "kazahstanskie-uchenye-ustanovili-kamery-slezheniya-za-pchelyami-novaya-tehnologiya-dlya-pasechnikov",
+      "title": "Казахские учёные внедрили цифровые ульи с камерами для наблюдения за пчёлами",
+      "region": "kz",
+      "date": "2026-12-31",
+      "score": 2,
+      "bodyCharacters": 761,
+      "paragraphs": 4,
+      "issues": [
+        {
+          "type": "specificity",
+          "weight": 2,
+          "message": "Нет числовых данных при коротком материале (проверить вручную)"
+        }
+      ]
+    },
+    {
       "slug": "kazahstanskij-rod-konyrat-okazalsya-samym-drevnim-po-genealogii",
       "title": "Историк подтвердил: конират – самый древний казахский род с глубокой генеалогией",
       "region": "kz",
@@ -3922,6 +3954,22 @@
       "date": "2026-12-21",
       "score": 2,
       "bodyCharacters": 921,
+      "paragraphs": 5,
+      "issues": [
+        {
+          "type": "specificity",
+          "weight": 2,
+          "message": "Нет числовых данных при коротком материале (проверить вручную)"
+        }
+      ]
+    },
+    {
+      "slug": "v-almatinskih-gorah-zafiksirovan-novyiy-uchastok-obitaniya-snezhnogo-barsa",
+      "title": "В алматинских горах зафиксирован новый участок обитания снежного барса",
+      "region": "kz",
+      "date": "2026-12-31",
+      "score": 2,
+      "bodyCharacters": 915,
       "paragraphs": 5,
       "issues": [
         {
@@ -6611,6 +6659,22 @@
       "score": 1,
       "bodyCharacters": 1121,
       "paragraphs": 4,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
+      "slug": "v-kazakhstane-vyrosli-minimalnaya-zarplata-mrp-i-pensii-2027",
+      "title": "В Казахстане с 2027 года повысили минимальную зарплату, МРП и пенсии: детали для казахстанцев",
+      "region": "kz",
+      "date": "2027-01-01",
+      "score": 1,
+      "bodyCharacters": 1214,
+      "paragraphs": 6,
       "issues": [
         {
           "type": "metadata",
