@@ -1,0 +1,47 @@
+{
+  "region": "global",
+  "slug": "samsung-predstavila-novuyu-liniyu-ozhidannykh-igrovykh-monitorov-2027",
+  "title": "Samsung поразила новыми игровыми OLED-мониторами с рекордной частотой обновления",
+  "description": "Компания Samsung представила линейку из шести игровых мониторов Odyssey с инновационными OLED-панелями, которые предложат выдающееся качество изображения и необычайно высокие частоты обновления — до 680 Гц.",
+  "date": "2027-01-02",
+  "category": "Технологии",
+  "sections": [
+    {
+      "heading": "Революционные характеристики нового Odyssey OLED G8",
+      "paragraphs": [
+        "Samsung анонсировала Odyssey OLED G8 с 32-дюймовым экраном, оснащённым панелью пятого поколения Penta Tandem QD-OLED с RGB-субпикселями для улучшенной чёткости текста, что является значительным шагом вперёд по сравнению с предыдущими моделями.",
+        "Монитор поддерживает три режима отображения: 4K при 360 Гц, 1440p при 520 Гц и 1080p при 680 Гц, что ставит новую планку в игровой индустрии по показателю частоты обновления."
+      ]
+    },
+    {
+      "heading": "Широкоформатные решения для геймеров с Odyssey OLED G9",
+      "paragraphs": [
+        "Для поклонников ультрашироких экранов Samsung подготовила 49-дюймовый Odyssey OLED G9 с соотношением сторон 32:9 и частотой до 360 Гц в разрешении 5120 × 1440.",
+        "Эта модель предлагает режим 2560 × 720 с частотой 720 Гц, что позволяет играть на сверхвысоких кадровых частотах в таких играх, как Counter-Strike 2 и Fortnite."
+      ]
+    },
+    {
+      "heading": "Дополнительные инновации и старт продаж",
+      "paragraphs": [
+        "На выставке CES 2027 Samsung также представит 42-дюймовый изогнутый OLED-монитор с частотой обновления 165 Гц и акустикой от JBL, а также 57-дюймовый ультраширокий LCD-монитор с разрешением Dual UHD и 240 Гц.",
+        "Все OLED-модели проходят сертификацию AMD FreeSync Premium Pro и G-Sync Compatible, что гарантирует плавность и отсутствие разрывов изображения. Цены и сроки начала продаж пока не объявлены."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Samsung is bringing a TV-sized OLED gaming monitor to CES",
+      "url": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/",
+      "published": "2026-12-30"
+    }
+  ],
+  "publishedAt": "2027-01-02T09:17:34.340Z",
+  "image": {
+    "url": "https://www.engadget.com/img/gallery/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/intro-1798661539.jpg",
+    "source": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/",
+    "credit": "Igor Bonifacic",
+    "license": "Лицензия не проверена",
+    "alt": "The Odyssey OLED G8 is one of 11 models that will make up the company",
+    "verified": true
+  }
+}
