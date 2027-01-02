@@ -1,7 +1,7 @@
 {
   "summary": {
-    "scanned": 1998,
-    "validJson": 1998,
+    "scanned": 2015,
+    "validJson": 2015,
     "invalidJson": 0,
     "reviewRecommended": 24,
     "highPriority": 1,
@@ -9,8 +9,8 @@
     "issueTypes": {
       "depth": 108,
       "quality": 3,
-      "specificity": 135,
-      "metadata": 233,
+      "specificity": 136,
+      "metadata": 236,
       "local": 3
     }
   },
@@ -2518,6 +2518,22 @@
       "score": 2,
       "bodyCharacters": 1031,
       "paragraphs": 4,
+      "issues": [
+        {
+          "type": "specificity",
+          "weight": 2,
+          "message": "Нет числовых данных при коротком материале (проверить вручную)"
+        }
+      ]
+    },
+    {
+      "slug": "beremennaya-na-21-nedele-prooperirovana-v-shymkente-posle-insulta",
+      "title": "В Шымкенте беременной на 21-й неделе прооперировали мозг после инсульта",
+      "region": "kz",
+      "date": "2027-01-02",
+      "score": 2,
+      "bodyCharacters": 775,
+      "paragraphs": 5,
       "issues": [
         {
           "type": "specificity",
@@ -5372,6 +5388,22 @@
       ]
     },
     {
+      "slug": "kz-bankovskie-depozity-noyabr-2026-rekord-zhilishte",
+      "title": "Казахстанцы рекордно пополнили депозиты в ноябре, бизнес снял сотни миллиардов из банков",
+      "region": "kz",
+      "date": "2027-01-01",
+      "score": 1,
+      "bodyCharacters": 1218,
+      "paragraphs": 6,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
       "slug": "legal-ai-startup-legora-raises-550m-series-e",
       "title": "Legal AI стартап Legora привлек $550 млн в раунде Series E с оценкой $8,8 млрд",
       "region": "unknown",
@@ -5384,6 +5416,22 @@
           "type": "metadata",
           "weight": 1,
           "message": "Регион не указан"
+        }
+      ]
+    },
+    {
+      "slug": "luchshie-stancii-lrt-v-astane-2026-pokazateli-i-plan-razvitiya",
+      "title": "Пассажиры совершили более 17,5 млн поездок на LRT в Астане в 2026 году",
+      "region": "kz",
+      "date": "2027-01-01",
+      "score": 1,
+      "bodyCharacters": 766,
+      "paragraphs": 4,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
         }
       ]
     },
@@ -6098,6 +6146,22 @@
       "date": "2026-12-24",
       "score": 1,
       "bodyCharacters": 1233,
+      "paragraphs": 6,
+      "issues": [
+        {
+          "type": "metadata",
+          "weight": 1,
+          "message": "Слишком длинное описание"
+        }
+      ]
+    },
+    {
+      "slug": "skolko-budut-stoit-documety-v-2027-v-kazakhstane",
+      "title": "В Казахстане заметно выросла стоимость паспортов и водительских прав в 2027 году",
+      "region": "kz",
+      "date": "2027-01-02",
+      "score": 1,
+      "bodyCharacters": 1095,
       "paragraphs": 6,
       "issues": [
         {
